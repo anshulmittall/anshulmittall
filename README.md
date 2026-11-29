@@ -49,7 +49,7 @@ R² **0.91**, and the CPCB air-quality category is exactly right on **72%** of t
 **Tech:** Python • Pandas • Scikit-learn • XGBoost • SHAP • Streamlit • Open-Meteo API
 
 🔗 **Repository:**
-https://github.com/anshulmittall/delhi-aqi-forecast
+https://github.com/anshulmittall/aqi
 
 ---
 
@@ -81,7 +81,7 @@ Forecasts the next **7 days** of daily FOODS sales for a Walmart store and measu
 **Tech:** Python • Pandas • Statsmodels • Prophet • XGBoost • Keras (LSTM) • Matplotlib
 
 🔗 **Repository:**
-https://github.com/anshulmittall/quickcommerce-demand-forecast
+https://github.com/anshulmittall/demand
 
 ---
 
@@ -99,8 +99,8 @@ An interactive simulator for automata theory: define your own **DFA, NFA or ε-N
 
 **Tech:** JavaScript • HTML • CSS
 
-🌐 **Live demo:** https://anshulmittall.github.io/dfa-nfa-visualizer/
-🔗 **Repository:** https://github.com/anshulmittall/dfa-nfa-visualizer
+🌐 **Live demo:** https://anshulmittall.github.io/automata/
+🔗 **Repository:** https://github.com/anshulmittall/automata
 
 ---
 
